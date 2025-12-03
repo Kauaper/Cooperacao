@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 213 231 44; /* Amarelo-limão */
+    --foreground: 0 53 59; /* Fundo azul escuro */
+    --card: 255 255 255;
+    --card-foreground: 0 53 59;
+    --popover: 255 255 255;
+    --popover-foreground: 0 53 59;
+    --primary: 47 191 160; /* Ciano */
+    --primary-foreground: 255 255 255;
+    --secondary: 127 194 65; /* Verde */
+    --secondary-foreground: 255 255 255;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 26 61 56; /* Triângulo central escuro */
+    --accent: 127 194 65; /* Verde */
+    --accent-foreground: 255 255 255;
+    --destructive: 220 84.2% 60.2%;
+    --destructive-foreground: 255 255 255;
+    --border: 26 61 56; /* Triângulo central escuro */
+    --input: 240 5.9% 90%;
+    --ring: 47 191 160; /* Ciano */
+    --chart-1: 127 194 65; /* Verde */
+    --chart-2: 47 191 160; /* Ciano */
+    --chart-3: 213 231 44; /* Amarelo-limão */
+    --chart-4: 0 53 59; /* Fundo azul escuro */
+    --chart-5: 26 61 56; /* Triângulo central escuro */
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Cores customizadas */
+.bg-primary-green {
+  background-color: rgb(127, 194, 65);
+}
+
+.bg-primary-cyan {
+  background-color: rgb(47, 191, 160);
+}
+
+.bg-primary-lime {
+  background-color: rgb(213, 231, 44);
+}
+
+.bg-primary-dark {
+  background-color: rgb(0, 53, 59);
+}
+
+.bg-primary-dark-accent {
+  background-color: rgb(26, 61, 56);
+}
+
+.text-primary-green {
+  color: rgb(127, 194, 65);
+}
+
+.text-primary-cyan {
+  color: rgb(47, 191, 160);
+}
+
+.text-primary-lime {
+  color: rgb(213, 231, 44);
+}
+
+.text-primary-dark {
+  color: rgb(0, 53, 59);
+}
+
+.text-primary-dark-accent {
+  color: rgb(26, 61, 56);
+}
+
+.border-primary-green {
+  border-color: rgb(127, 194, 65);
+}
+
+.border-primary-cyan {
+  border-color: rgb(47, 191, 160);
+}
+
+.border-primary-lime {
+  border-color: rgb(213, 231, 44);
+}
+
+.border-primary-dark {
+  border-color: rgb(0, 53, 59);
+}
+
+.border-primary-dark-accent {
+  border-color: rgb(26, 61, 56);
+}
